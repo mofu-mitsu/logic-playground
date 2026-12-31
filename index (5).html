@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GNTX973GET"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GNTX973GET');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  
+  <!-- SEO & OGP Meta Tags -->
+  <title>ソシオTi強度チェッカー - 論理研究室 - | ソシオニクス内向思考診断</title>
+  <meta name="description" content="あなたのソシオニクスにおけるTi（内向思考）の強度と配置を分析する体験型性格診断ツールです。論理の迷宮で遊びながら、あなたの認知の癖を導き出します。">
+  <meta property="og:title" content="ソシオTi強度チェッカー - 論理研究室 -">
+  <meta property="og:description" content="あなたのTi（内向思考）はどの配置？ソシオニクスの8機能からあなたの論理構造をスキャンします。">
+  <meta property="og:image" content="https://mofu-mitsu.github.io/logic-playground/ogp.png">
+  <meta property="og:url" content="https://mofu-mitsu.github.io/logic-playground/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon (絵文字 🐛) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐛</text></svg>">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1330533639940949"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- EXITボタン（JSで挙動を制御） -->
+  <button id="exit-btn" class="exit-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i> EXIT</button>
+
+  <div class="glass-container" id="app">
+    <div id="start-screen">
+      <h1><i class="fa-solid fa-microchip"></i> ソシオTi強度チェッカー</h1>
+      <p>論理研究室へようこそ。<br>あなたのTi構造をスキャンします。</p>
+      <div class="user-info">
+        <input type="text" id="self-id" placeholder="自認タイプ (例: LII, INTJ 5w6)">
+      </div>
+      <button class="choice-btn" id="start-btn">研究を開始する</button>
+    </div>
+
+    <div id="loading-screen" class="hidden">
+      <div class="loader"></div>
+      <p class="loading-text" id="loader-text">脳内論理構造をスキャン中...</p>
+    </div>
+
+    <div id="question-screen" class="hidden scroll-area">
+      <main id="question-container"></main>
+    </div>
+
+    <div id="result-screen" class="hidden scroll-area"></div>
+  </div>
+
+  <div id="bug-container">
+    <div id="bug-bubble" class="bubble hidden">...</div>
+    <div id="bug" class="bug-icon">🐛</div>
+  </div>
+
+  <div id="darling-container" class="hidden">
+    <div id="darling-bubble" class="bubble-pink"></div>
+    <div id="darling" class="darling-icon">🥺</div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+
+<details id="tool-about" style="max-width:760px;margin:2.5em auto;padding:0 1.2em;font-size:15px;line-height:1.9;text-align:left;border-top:1px solid rgba(128,128,128,.35);">
+<summary style="cursor:pointer;padding:.6em 0;font-size:.8em;font-weight:500;opacity:.7;letter-spacing:.02em;">このツールについて（使い方・よくある質問）</summary>
+<div style="padding-bottom:1.5em;">
+<h2 style="font-size:1.05em;margin:1.4em 0 .5em;letter-spacing:.02em;">ソシオTi強度チェッカーとは</h2>
+<p style="margin:0 0 1em;">ソシオニクスのTi（内向思考）が、あなたの中でどれくらい強く、どう配置されているかを、ミニゲーム形式で見ていくツールです。論理の迷宮を進みながら、認知の癖を出します。</p>
+<h2 style="font-size:1.05em;margin:1.4em 0 .5em;letter-spacing:.02em;">使い方</h2>
+<ol style="padding-left:1.5em;margin:0 0 1em;"><li>「研究を開始する」を押します。</li><li>案内に沿って選択肢を選び、ミニゲームを進めます。</li><li>最後にTiの強度と配置の結果が出ます。</li></ol>
+<h2 style="font-size:1.05em;margin:1.4em 0 .5em;letter-spacing:.02em;">よくある質問</h2>
+<dl style="margin:0 0 1em;"><dt style="font-weight:bold;margin-top:.8em;">ソシオニクスを知らなくても使えますか</dt><dd style="margin:.2em 0 0 0;">使えます。用語の説明を読みながら進められます。</dd><dt style="font-weight:bold;margin-top:.8em;">所要時間は</dt><dd style="margin:.2em 0 0 0;">5分ほどです。</dd></dl>
+<p style="font-size:.85em;opacity:.75;margin:1.5em 0 0;">入力した内容はお使いの端末内（ブラウザ）で処理され、当サイトのサーバーには送信されません。アクセス解析のためGoogle Analyticsを利用しています。詳しくは<a href="https://mofu-mitsu.github.io/policy.html" style="color:inherit;">プライバシーポリシー</a>をご覧ください。</p>
+</div>
+</details><style>html,body{overflow:visible}</style><script>(function(){var d=document.getElementById('tool-about');if(!d)return;
+function vis(el){if(!el)return false;if(el.hasAttribute('hidden'))return false;var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||parseFloat(cs.opacity)===0)return false;return el.getClientRects().length>0;}
+var S=[],A=document.querySelectorAll('[id]');for(var i=0;i<A.length;i++){if(/^(start|title)[-_]?screen$/i.test(A[i].id))S.push(A[i]);}
+if(!S.length)return;var t=0,l=0;
+function sync(){t=0;l=Date.now();var on=false;for(var i=0;i<S.length;i++){if(vis(S[i])){on=true;break;}}d.style.display=on?'':'none';}
+function q(){if(t)return;var w=Date.now()-l;if(w>120){sync();}else{t=setTimeout(function(){t=0;sync();},120);}}
+sync();
+try{new MutationObserver(q).observe(document.documentElement,{subtree:true,attributes:true,attributeFilter:['class','style','hidden']});}catch(e){}
+setInterval(function(){if(!t)sync();},800);})();</script>
+<style>/* body が display:flex の行レイアウトなので、ツール説明をアプリの下に全幅で置く */body{flex-wrap:wrap}#tool-about{flex:0 0 100%;box-sizing:border-box}</style>
+</body>
+</html>
